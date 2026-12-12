@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary_indigo">#3F51B5</color>
+    <color name="primary_dark">#303F9F</color>
+    <color name="accent_color">#5C6BC0</color>
+    <color name="bg_light">#F8F9FA</color>
+
+    <color name="fixed_text_color">#1A237E</color>
+    <color name="editable_text_color">#212121</color>
+    <color name="error_text_color">#D32F2F</color>
+    <color name="correct_text_color">#2E7D32</color>
+</resources>

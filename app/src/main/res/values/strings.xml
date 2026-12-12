@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sudoku Game</string>
+    <string name="completed_games_format">Completed Games: %1$d</string>
+    <string name="best_time_format">Best Time: %1$s</string>
+    <string name="timer_format">⏱ %1$02d:%2$02d</string>
+    <string name="level_format">Level: %1$s</string>
+    <string name="start_game">Start Game</string>
+    <string name="cancel_game">Cancel Game</string>
+    <string name="level_selector">Select Level</string>
+    <string name="status_ready">Press START to play Sudoku!</string>
+    <string name="status_playing">Fill in the empty cells with digits 1 to %1$d!</string>
+    <string name="status_won">🎉 Congratulations! You won!</string>
+    <string name="status_time_up">⏰ Time\'s up! Game over.</string>
+    <string name="status_out_of_lives">💔 Game Over! You ran out of hearts.</string>
+    <string name="status_cancelled">Game cancelled.</string>
+    <string name="easy_4x4">Easy (4x4)</string>
+    <string name="medium_6x6">Medium (6x6)</string>
+    <string name="hard_9x9">Hard (9x9)</string>
+</resources>
